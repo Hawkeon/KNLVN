@@ -13,7 +13,7 @@ class GameMenu:
         self.frame.pack(pady=50)
 
         # Tạo tiêu đề cho menu chính
-        self.title = tk.Label(self.frame, text="Man In Red", font=("Hitmarker", 40))
+        self.title = tk.Label(self.frame, text="BTL2024", font=("Hitmarker", 40))
         self.title.pack(pady=10)
 
         # Tạo chỗ nhập tên người chơi

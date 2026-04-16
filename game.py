@@ -81,7 +81,7 @@ class Game:
         
     def run(self):
         # Tải file nhạc 'music.wav' từ thư mục 'data'
-        pygame.mixer.music.load('data/nhac dang xinh.wav')
+        pygame.mixer.music.load('data/bgm.wav')
         # Đặt âm lượng của nhạc nền
         pygame.mixer.music.set_volume(0.1)
         # Phát nhạc nền lặp lại vô hạn
